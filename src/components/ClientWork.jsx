@@ -60,6 +60,7 @@ export default function ClientWork() {
                 <div className="client-body">
                   <h3 className="client-title">{work.title}</h3>
                   <p className="client-subtitle">{work.subtitle}</p>
+                  {work.role && <p className="client-role">{work.role}</p>}
                   <p className="client-desc">{work.description}</p>
                   <div className="tag-row">
                     {work.tags.map((tag) => (

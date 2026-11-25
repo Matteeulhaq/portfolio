@@ -13,8 +13,7 @@ export default function Hero() {
           </p>
           <h1 className="hero-title">
             Hi, I&apos;m <span className="accent">{profile.name}</span>.
-            <br />
-            {profile.tagline}
+            <span className="hero-tagline">{profile.tagline}</span>
           </h1>
           <p className="hero-sub">
             From LLM-powered research assistants to localized multi-region platforms — I take

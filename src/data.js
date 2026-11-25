@@ -154,8 +154,9 @@ export const clientWork = [
   {
     title: 'TrueTone Painting',
     subtitle: 'Ottawa painting company — marketing site',
+    role: 'Designed & delivered end-to-end · Ongoing support & maintenance',
     description:
-      'A premium service-business website for an Ottawa painting company. Conversion-focused structure with service detail pages, a systematic process section, FAQ, and free-estimate calls to action throughout.',
+      'A premium service-business website for an Ottawa painting company. Conversion-focused structure with service detail pages, a systematic process section, FAQ, and free-estimate calls to action throughout. I continue to provide ongoing support and updates after launch.',
     image: truetoneImg,
     url: 'https://www.truetonepaint.ca/',
     tags: ['Next.js', 'Tailwind CSS', 'SEO', 'Responsive'],
@@ -163,6 +164,7 @@ export const clientWork = [
   {
     title: 'Pallatus Health — Regional Network',
     subtitle: '6 localized hospice & palliative care sites',
+    role: 'Designed & delivered all 6 regional sites',
     description:
       'A network of six region-specific websites for a hospice and palliative care provider. One shared design system, with localized copy, SEO metadata, and imagery tailored to each service area.',
     image: pallatusImg,
