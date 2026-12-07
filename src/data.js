@@ -27,7 +27,7 @@ export const experience = [
   {
     company: 'WAYSEL',
     role: 'AI Engineer',
-    period: 'Jul 2025 — Present',
+    period: 'Jul 2025 — Nov 2026',
     location: 'Islamabad, Pakistan',
     points: [
       'Train and mentor an intern — guiding day-to-day tasks, code reviews, and skill development.',
