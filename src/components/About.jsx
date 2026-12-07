@@ -21,11 +21,11 @@ export default function About() {
             <div className="about-card">
               <h3>What I do</h3>
               <ul>
-                <li>Design and ship LLM-powered applications, RAG pipelines, and fine-tuned models</li>
+                <li>Design and ship LLM-powered applications, RAG pipelines, fine-tuned models, and MCP integrations</li>
                 <li>Build Voice AI automation workflows and Make.com integrations for clients</li>
-                <li>Build full-stack products with React, Next.js, Django, Flask, and Flutter</li>
-                <li>Contribute features to open-source platforms like CVAT</li>
-                <li>Deliver client websites — from single sites to localized regional networks</li>
+                <li>Architect full-stack web, mobile, and internal CRM products with Next.js, React, Flutter, Django, and AWS</li>
+                <li>Establish CI/CD pipelines, staged preview environments, and AI-assisted team engineering workflows</li>
+                <li>Contribute to open-source platforms like CVAT and ship localized multi-region client websites</li>
               </ul>
             </div>
           </Reveal>
