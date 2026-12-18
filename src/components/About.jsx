@@ -1,13 +1,18 @@
 import Reveal from './Reveal'
 import { profile } from '../data'
+import SectionHeading from './SectionHeading'
 
 export default function About() {
   return (
     <section className="section" id="about">
       <div className="container">
         <Reveal>
-          <p className="section-eyebrow">About</p>
-          <h2 className="section-title">Engineering AI-native products</h2>
+          <SectionHeading
+            index="I"
+            label="Profile"
+            title={<>What I <em>build.</em></>}
+            description="AI, healthcare, and product engineering."
+          />
         </Reveal>
         <div className="about-grid">
           <Reveal delay={80}>
@@ -19,13 +24,12 @@ export default function About() {
           </Reveal>
           <Reveal delay={160}>
             <div className="about-card">
-              <h3>What I do</h3>
+              <p className="card-kicker">Working across the stack</p>
+              <h3>From concept to production.</h3>
               <ul>
-                <li>Design and ship LLM-powered applications, RAG pipelines, fine-tuned models, and MCP integrations</li>
-                <li>Build Voice AI automation workflows and Make.com integrations for clients</li>
-                <li>Architect full-stack web, mobile, and internal CRM products with Next.js, React, Flutter, Django, and AWS</li>
-                <li>Establish CI/CD pipelines, staged preview environments, and AI-assisted team engineering workflows</li>
-                <li>Contribute to open-source platforms like CVAT and ship localized multi-region client websites</li>
+                <li>Build AI applications, RAG pipelines, and Voice AI workflows.</li>
+                <li>Ship mobile, web, and backend products on AWS.</li>
+                <li>Lead client delivery and contribute to open-source projects.</li>
               </ul>
             </div>
           </Reveal>

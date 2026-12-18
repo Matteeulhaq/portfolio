@@ -2,11 +2,10 @@ import { useEffect, useState } from 'react'
 import { profile } from '../data'
 
 const links = [
-  { href: '#about', label: 'About' },
   { href: '#experience', label: 'Experience' },
   { href: '#projects', label: 'Projects' },
-  { href: '#client-work', label: 'Client Work' },
-  { href: '#skills', label: 'Skills' },
+  { href: '#client-work', label: 'Client work' },
+  { href: '#skills', label: 'Toolkit' },
   { href: '#contact', label: 'Contact' },
 ]
 
@@ -24,8 +23,13 @@ export default function Navbar() {
     <header className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <nav className="container navbar-inner">
         <a href="#top" className="logo">
-          <span className="logo-mark">M</span>
-          <span className="logo-text">{profile.name.split(' ')[0]}</span>
+          <span className="logo-mark" aria-hidden="true">
+            <i />
+            <i />
+            <i />
+            <i />
+          </span>
+          <span className="logo-text">{profile.name}</span>
         </a>
         <button
           className="nav-toggle"
@@ -46,8 +50,8 @@ export default function Navbar() {
             </li>
           ))}
           <li>
-            <a className="nav-cta" href={profile.github} target="_blank" rel="noreferrer">
-              GitHub
+            <a className="nav-cta" href={`mailto:${profile.email}`}>
+              Get in touch <span aria-hidden="true">↗</span>
             </a>
           </li>
         </ul>

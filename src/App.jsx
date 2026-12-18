@@ -5,6 +5,7 @@ import Experience from './components/Experience'
 import Projects from './components/Projects'
 import ClientWork from './components/ClientWork'
 import Skills from './components/Skills'
+import Credentials from './components/Credentials'
 import Contact from './components/Contact'
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         <Projects />
         <ClientWork />
         <Skills />
+        <Credentials />
         <Contact />
       </main>
     </>

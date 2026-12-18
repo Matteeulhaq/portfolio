@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Reveal from './Reveal'
 import { clientWork } from '../data'
+import SectionHeading from './SectionHeading'
 
 function RegionSwitcher({ regions }) {
   const [active, setActive] = useState(0)
@@ -37,12 +38,12 @@ export default function ClientWork() {
     <section className="section section-alt" id="client-work">
       <div className="container">
         <Reveal>
-          <p className="section-eyebrow">Client Work</p>
-          <h2 className="section-title">Websites in production</h2>
-          <p className="section-sub">
-            Client sites designed and shipped for real businesses — including a six-site
-            localized regional network.
-          </p>
+          <SectionHeading
+            index="IV"
+            label="Client work"
+            title={<>Built for the <em>real world.</em></>}
+            description="Production websites made for real businesses, from local lead generation to a multi-region care network."
+          />
         </Reveal>
         <div className="client-list">
           {clientWork.map((work, i) => (

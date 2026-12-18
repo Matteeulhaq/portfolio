@@ -9,7 +9,7 @@ export default function Contact() {
       <div className="container">
         <Reveal>
           <p className="section-eyebrow">Contact</p>
-          <h2 className="section-title">Let&apos;s build something together</h2>
+          <h2 className="section-title">Let&apos;s <em>talk.</em></h2>
           <p className="section-sub">
             I&apos;m open to AI engineering roles, freelance web projects, and open-source
             collaboration. Reach out — I usually reply within a day.

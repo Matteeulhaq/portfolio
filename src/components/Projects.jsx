@@ -1,17 +1,18 @@
 import Reveal from './Reveal'
 import { projects } from '../data'
+import SectionHeading from './SectionHeading'
 
 export default function Projects() {
   return (
     <section className="section" id="projects">
       <div className="container">
         <Reveal>
-          <p className="section-eyebrow">Projects</p>
-          <h2 className="section-title">Things I&apos;ve built and contributed to</h2>
-          <p className="section-sub">
-            AI platforms, full-stack applications, and open-source work — with code on GitHub
-            where it&apos;s public.
-          </p>
+          <SectionHeading
+            index="III"
+            label="Projects"
+            title={<>Selected <em>work.</em></>}
+            description="Products and contributions spanning AI, healthcare, full-stack engineering, and open source."
+          />
         </Reveal>
         <div className="projects-grid">
           {projects.map((project, i) => (
@@ -45,6 +46,16 @@ export default function Projects() {
                     <li key={highlight}>{highlight}</li>
                   ))}
                 </ul>
+                {project.details?.length > 0 && (
+                  <details className="project-details">
+                    <summary>More details</summary>
+                    <ul className="project-highlights">
+                      {project.details.map((detail) => (
+                        <li key={detail}>{detail}</li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
                 <div className="tag-row">
                   {project.tech.map((tech) => (
                     <span className="tag" key={tech}>

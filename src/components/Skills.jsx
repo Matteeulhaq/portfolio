@@ -1,13 +1,18 @@
 import Reveal from './Reveal'
 import { skills } from '../data'
+import SectionHeading from './SectionHeading'
 
 export default function Skills() {
   return (
     <section className="section" id="skills">
       <div className="container">
         <Reveal>
-          <p className="section-eyebrow">Skills</p>
-          <h2 className="section-title">Tools of the trade</h2>
+          <SectionHeading
+            index="V"
+            label="Toolkit"
+            title={<>The <em>toolkit.</em></>}
+            description="The technologies and disciplines I use to design, build, and ship."
+          />
         </Reveal>
         <div className="skills-grid">
           {skills.map((group, i) => (

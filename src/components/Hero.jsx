@@ -1,43 +1,43 @@
 import { profile } from '../data'
 import headshot from '../assets/headshot.jpg'
 
+const currentYear = new Date().getFullYear()
+
 export default function Hero() {
+  const [firstName, ...restOfName] = profile.name.split(' ')
+
   return (
     <section className="hero" id="top">
-      <div className="hero-glow" aria-hidden="true" />
-      <div className="container hero-inner">
-        <div className="hero-content">
-          <p className="hero-eyebrow">
-            <span className="status-dot" />
-            {profile.role} · {profile.location}
-          </p>
-          <h1 className="hero-title">
-            Hi, I&apos;m <span className="accent">{profile.name}</span>.
-            <span className="hero-tagline">{profile.tagline}</span>
-          </h1>
-          <p className="hero-sub">
-            From LLM-powered research assistants to localized multi-region platforms — I take
-            products from idea to deployed, production-ready software.
-          </p>
-          <div className="hero-actions">
-            <a href="#projects" className="btn btn-primary">
-              View my work
-            </a>
-            <a href={profile.github} target="_blank" rel="noreferrer" className="btn btn-ghost">
-              GitHub profile
-            </a>
-          </div>
-          <div className="hero-stats">
-            {profile.stats.map((stat) => (
-              <div className="stat" key={stat.label}>
-                <span className="stat-value">{stat.value}</span>
-                <span className="stat-label">{stat.label}</span>
-              </div>
-            ))}
-          </div>
+      <div className="container">
+        <div className="resume-masthead">
+          <span>Curriculum vitae</span>
+          <span>{profile.location} · {currentYear}</span>
         </div>
-        <div className="hero-photo">
-          <img src={headshot} alt={`Portrait of ${profile.name}`} />
+        <div className="hero-inner">
+          <div className="hero-content">
+            <p className="hero-eyebrow">
+              <span className="status-dot" />
+              {profile.role}
+            </p>
+            <h1 className="hero-title">
+              {firstName} <em>{restOfName.join(' ')}</em>
+            </h1>
+            <p className="hero-sub">{profile.tagline}</p>
+            <div className="hero-links">
+              <a href={`mailto:${profile.email}`}><span>Email</span>{profile.email} ↗</a>
+              <a href={profile.linkedin} target="_blank" rel="noreferrer"><span>LinkedIn</span>Profile ↗</a>
+              <a href={profile.github} target="_blank" rel="noreferrer"><span>GitHub</span>Projects ↗</a>
+            </div>
+          </div>
+          <figure className="hero-portrait">
+            <div className="portrait-frame">
+              <img src={headshot} alt={`Portrait of ${profile.name}`} />
+              <span className="portrait-marker" aria-hidden="true" />
+            </div>
+          </figure>
+        </div>
+        <div className="hero-bottomline">
+          <a href="#experience">Explore experience ↓</a>
         </div>
       </div>
     </section>
